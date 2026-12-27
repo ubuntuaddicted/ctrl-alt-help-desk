@@ -486,6 +486,17 @@ If a send fails, the reason shows on the schedule and the app tries again the ne
 
 Admins set both under **Settings > General**. The name is saved with **Save changes**; the logo (PNG, JPG, WebP, GIF or SVG) is saved as soon as you pick it. They appear in the agent menu, sign-in page and request portal, on the browser tab, and in the phone app's name and icon. The logo is stored in the database, so backups include it. **Use built-in logo** removes it. A phone that already has the app installed may keep the old icon until it is added again.
 
+## One help desk for several clients
+
+If you support several companies that must not learn about each other, list each one as a department and turn on **Keep clients separate** under **Settings > General**. Each client then gets its own private request link, and the client is filled in from the link.
+
+- The public pages never list the departments, and a link shows only that client's name. `/#/submit` without a link asks people to use the one they were given.
+- Outage notices, maintenance windows, known issues and knowledge articles show only to the client they are for. You choose **All clients** or one client when you post.
+- Tickets from different clients cannot be merged or linked to the same major incident, and a known address of one client cannot be copied on another's ticket.
+- Staff accounts see every client, so never give a client one. Service catalog items, workflow names and the help desk name are shared by all clients, so keep client names out of them. Ticket numbers are shared too.
+- Turn on **Require sign-in** as well if requests must come from a verified address.
+- For the help widget, add the last part of the link: `<script src="https://help.example.org/widget.js" data-client="LINK-KEY" defer></script>`.
+
 ## Using it on a phone
 
 The agent screens work on a phone, and the app can be installed to the home screen (browser menu, Add to Home screen).
